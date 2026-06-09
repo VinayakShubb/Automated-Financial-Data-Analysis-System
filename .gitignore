@@ -1,0 +1,65 @@
+# Environment variables — never commit API keys to version control
+.env
+
+# Python bytecode — generated automatically, not needed in version control
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+.report_venv/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local generated storage — ChromaDB + LLM cache, regenerated at runtime
+storage/
+
+# Real bank statement dataset — contains PII, never commit
+Bank-statements-dataset/
+
+# Streamlit dev/testing interface — local tool only, not production code
+app.py
+
+# Upload folder — investigator files are not part of the codebase
+uploads/
+
+# Generated run outputs — reports, graphs, extractions, evaluations
+outputs/
+analysis/outputs/
+
+# Synthetic test dataset and synthetic dev artifacts
+synthetic_test_data/
+analysis/synthetic_cases/
+
+# Local-only verification viewer & dev tools — internal aids, never pushed
+tools/
+
+# Stale/duplicate nested copies
+chatbot_ui/
+"analysis phase cidecode hackathon/"
+
+# macOS metadata files
+.DS_Store
+
+# IDE project files
+.vscode/
+.idea/
+*.swp
+
+# Misc caches
+chroma_store/
+.pytest_cache/
+tmp/
+
+# Root-level lockfile stub — the real frontend lockfile lives in frontend/
+/package-lock.json
+
+# Video assets
+*.mp4
+!frontend/public/*.mp4
